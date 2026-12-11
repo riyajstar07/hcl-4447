@@ -34,4 +34,4 @@ bin/
 *.iml
 
 ### Java compiled files ###
-*.class
+*.class*.class

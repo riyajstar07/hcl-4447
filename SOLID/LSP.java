@@ -1,0 +1,42 @@
+
+package SOLID;
+
+class Bird {
+
+    public void eat() {
+        System.out.println("Bird is eating");
+    }
+}
+interface Flyable {
+
+    void fly();
+}
+
+
+class Sparrow extends Bird implements Flyable {
+
+    public void fly() {
+        System.out.println("Sparrow is flying");
+    }
+}
+
+class Penguin extends Bird {
+
+    public void swim() {
+        System.out.println("Penguin is swimming");
+    }
+}
+
+public class LSP {
+
+    public static void main(String[] args) {
+
+        Sparrow sparrow = new Sparrow();
+        sparrow.eat();
+        sparrow.fly();
+
+        Penguin penguin = new Penguin();
+        penguin.eat();
+        penguin.swim();
+    }
+}
